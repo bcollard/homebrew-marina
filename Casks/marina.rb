@@ -2,15 +2,15 @@
 cask "marina" do
   binary "marina", target: "klimax"
 
-  version "0.3.11"
+  version "0.3.12"
 
   on_macos do
     on_arm do
-      sha256 "73128748b61a5bb6611c97aa74b055f4db316a7d9835d80dd284496cc822d1e7"
+      sha256 "6622ac9da1cf79aa5815660aa82e70f05ff50a584de70c3f890d71270ac3c92a"
       url "https://github.com/bcollard/marina/releases/download/v#{version}/marina_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2d42c7218ef576ad8e9e19ec0188c9d9d6d7678bc60b1261c722ba1f25d86794"
+      sha256 "70822c1443185776f45c95295685b64ccd3d6a8637c31762d320e9a5f83c885c"
       url "https://github.com/bcollard/marina/releases/download/v#{version}/marina_#{version}_darwin_amd64.tar.gz"
     end
   end
