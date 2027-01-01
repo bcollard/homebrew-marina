@@ -1,6 +1,6 @@
 cask "marina-ui" do
-  version "0.5.10"
-  sha256 "0248b31761c404f6251ad45cfc38dd5abeee542cf5c73445e39821daee5e6089"
+  version "0.5.11"
+  sha256 "520ecf95e749222a428e16e1545d90aa08bfdc89d7e058fd795344d3b347cdae"
 
   url "https://github.com/bcollard/marina-ui/releases/download/v#{version}/MarinaUI.dmg"
   name "Marina"
